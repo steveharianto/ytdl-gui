@@ -1,0 +1,4 @@
+yt-dlp
+Pillow
+mutagen
+# pyinstaller is only needed when running build.ps1

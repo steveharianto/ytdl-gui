@@ -1,0 +1,21 @@
+# Build & release artifacts
+release/
+build/
+dist/
+*.spec
+*.exe
+
+# Downloaded media
+videos/
+audio/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
